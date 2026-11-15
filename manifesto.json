@@ -1,9 +1,29 @@
 {
   "formato": 1,
   "produto": "central-suporte",
-  "sequencia": 45,
-  "emitidoEm": "2026-11-13T19:34:47Z",
+  "sequencia": 46,
+  "emitidoEm": "2026-11-15T12:56:05Z",
   "versoes": [
+    {
+      "versao": "0.9.42",
+      "data": "2026-11-15",
+      "canais": [
+        "geral",
+        "piloto"
+      ],
+      "sha256": "b058e76da81878bf0cc0e7fa1dd4cd79a8a8c7854ce21e40fd191fe4fdd1000c",
+      "tamanho": 37049197,
+      "restauravel": true,
+      "formatoDados": 1,
+      "retirada": false,
+      "motivo": "",
+      "tipos": [
+        "correcao",
+        "melhoria"
+      ],
+      "notas": "A Central de Suporte não pede mais para entrar a cada reinício quem escolher Agora não. Colar texto mantém a formatação. Quem atende ganha os botões Solucionar, Fechar chamado e + Observador.",
+      "obrigatoria": true
+    },
     {
       "versao": "0.9.41",
       "data": "2026-11-13",
