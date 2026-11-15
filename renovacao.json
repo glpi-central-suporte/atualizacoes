@@ -1,8 +1,8 @@
 {
   "formato": 1,
   "produto": "central-suporte",
-  "sequenciaManifesto": 45,
-  "sha256Manifesto": "56fdf19946488270c441d6c76ca56beb38ba460cb4d87bbe620eca3e2955490f",
-  "emitidoEm": "2026-11-13T19:34:56Z",
-  "validoAte": "2027-02-11T19:34:56Z"
+  "sequenciaManifesto": 46,
+  "sha256Manifesto": "e703f3bdf8c4e3d3e84d1f47a9ad3cdbe0fb92e3301ec75c3b623d9c3f8b910a",
+  "emitidoEm": "2026-11-15T12:56:16Z",
+  "validoAte": "2027-02-13T12:56:16Z"
 }
