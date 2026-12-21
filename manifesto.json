@@ -1,9 +1,27 @@
 {
   "formato": 1,
   "produto": "central-suporte",
-  "sequencia": 46,
-  "emitidoEm": "2026-11-15T12:56:05Z",
+  "sequencia": 47,
+  "emitidoEm": "2026-12-21T16:59:56Z",
   "versoes": [
+    {
+      "versao": "0.9.43",
+      "data": "2026-12-21",
+      "canais": [
+        "piloto"
+      ],
+      "sha256": "defd65459316d07dc837fdfd6784b54ce7521a977746caaa9533109b8932584c",
+      "tamanho": 37056249,
+      "restauravel": true,
+      "formatoDados": 1,
+      "retirada": false,
+      "motivo": "",
+      "tipos": [
+        "correcao",
+        "melhoria"
+      ],
+      "notas": "Novidades de chamados já atendidos (até pelo site do GLPI) saem sozinhas e o lembrete para. Técnico sem permissão de anexos vê o aviso para abrir no navegador."
+    },
     {
       "versao": "0.9.42",
       "data": "2026-11-15",
