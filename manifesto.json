@@ -1,9 +1,27 @@
 {
   "formato": 1,
   "produto": "central-suporte",
-  "sequencia": 47,
-  "emitidoEm": "2026-12-21T16:59:56Z",
+  "sequencia": 48,
+  "emitidoEm": "2026-12-21T18:39:33Z",
   "versoes": [
+    {
+      "versao": "0.9.44",
+      "data": "2026-12-21",
+      "canais": [
+        "piloto"
+      ],
+      "sha256": "e8e432d845f42cbd6f112e16906f190bbbedb3e6c185e3408ba11d16e939e253",
+      "tamanho": 37055382,
+      "restauravel": true,
+      "formatoDados": 1,
+      "retirada": false,
+      "motivo": "",
+      "tipos": [
+        "correcao",
+        "melhoria"
+      ],
+      "notas": "Novidades já tratadas no GLPI (até pelo site) saem sozinhas; chamado que já chega com dono não conta como novo; etiqueta Novidade nos cartões; técnico sem permissão de anexos vê o aviso para abrir no navegador."
+    },
     {
       "versao": "0.9.43",
       "data": "2026-12-21",
